@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="折域 · 图形标志">
+<g transform="rotate(0 50 50)">
+<g class="fold-0">
+<path d="M9 33L51 9H86.5L48 47.5H30L9 68.5Z" fill="#151E2B"/>
+<path d="M9 33L51 9H72L30 33L9 68.5Z" fill="#2454C6"/>
+</g>
+</g>
+<g transform="rotate(180 50 50)">
+<g class="fold-1">
+<path d="M9 33L51 9H86.5L48 47.5H30L9 68.5Z" fill="#151E2B"/>
+<path d="M9 33L51 9H72L30 33L9 68.5Z" fill="#647689"/>
+</g>
+</g>
+</svg>

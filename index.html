@@ -1,21 +1,47 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>岐语桥</title>
-  <style>
-    body { margin: 0; background: #f7f6ef; color: #164940; font-family: system-ui, sans-serif; }
-    main { max-width: 36rem; margin: 20vh auto 0; padding: 0 8vw; }
-    h1 { font-size: clamp(3rem, 8vw, 5rem); margin: 0 0 1rem; }
-    p { line-height: 1.8; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>岐语桥 · 跨语言知识工作台与语智评测平台</title>
+<meta name="description" content="面向中医药国际交流，查阅汉匈双语资料、追溯译文出处，对照不同模型的回答与评分。">
+<link rel="icon" href="assets/facet.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
 </head>
-<body>
-  <main>
-    <h1>岐语桥</h1>
-    <p>面向中医药国际交流，提供汉匈专业知识查询、资料整理和辅助翻译支持。</p>
-    <small>网站筹备中</small>
-  </main>
+<body id="top">
+<header><nav>
+<a class="brand" href="#top"><img src="assets/facet.svg" alt="" width="29">岐语桥</a>
+<a href="#workspace">知识工作台</a><a href="#evaluation">语智评测</a>
+<button id="play"><span aria-hidden="true">▷</span> 产品短片</button>
+</nav></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="intro">
+<small>岐语桥　/　汉匈语言服务</small>
+<h1>跨越语言，<br>读懂中医药。</h1>
+<p>从查找双语资料到核对专业译文，随时回看原文，比较不同模型对同一句话的理解。</p>
+<div class="actions"><a href="#workspace">探索产品　↓</a><button id="watch"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M10 7.5L17 12l-7 4.5z"/></svg>观看《这一笔》</button></div>
+</div>
+<img class="art" src="assets/cover.webp" alt="蓝白对话气泡中的两段语音波形">
+</div></div>
+<section id="workspace">
+<small>01　/　跨语言知识工作台</small>
+<h2>带着问题读资料，沿着出处看原文。</h2>
+<p>导入中文和匈牙利语文稿。查找一个术语时，可以打开引用段落核对上下文，也可以从星图里探索相关概念。</p>
+<div class="switch"><button data-view="answers" aria-pressed="true">资料问答</button><button data-view="map" aria-pressed="false">知识星图</button></div>
+<button class="zoom" aria-label="放大工作台截图"><img src="assets/answers.webp" alt="资料问答" loading="lazy"></button>
+</section>
+<section id="evaluation">
+<small>02　/　语智评测平台</small>
+<h2>从一项评分，看到每个模型的回答。</h2>
+<p>把同一道题的回答并排展开，逐句比较译法。再查看各项得分，核对哪些题目还没有计入统计。</p>
+<div class="switch"><button data-view="compare" aria-pressed="true">同题对照</button><button data-view="scores" aria-pressed="false">评分分析</button><button data-view="audit" aria-pressed="false">核对统计</button></div>
+<button class="zoom" aria-label="放大评测平台截图"><img src="assets/compare.webp" alt="同题对照" loading="lazy"></button>
+</section>
+</main>
+<footer><a class="brand" href="#top"><img src="assets/facet.svg" alt="" width="25">岐语桥</a><a href="#top">回到顶部 ↑</a></footer>
+<dialog aria-label="产品预览"><form method="dialog"><button aria-label="关闭">×</button></form>
+<video controls playsinline preload="none" src="assets/film.mp4" aria-label="这一笔 · 中匈双语版"></video><img hidden alt=""></dialog>
 </body>
 </html>
