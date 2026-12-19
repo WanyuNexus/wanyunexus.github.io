@@ -67,4 +67,13 @@ const observer = new IntersectionObserver(entries => {
     observer.unobserve(entry.target);
   });
 }, {threshold:.15});
-document.querySelectorAll('section').forEach(section => observer.observe(section));
+document.querySelectorAll('section:not(#uses)').forEach(section => observer.observe(section));
+
+const cases = document.querySelector('#uses .cases');
+const casesObserver = new IntersectionObserver(entries => {
+  const entry = entries.at(-1);
+  if (entry.intersectionRatio < .35) return;
+  cases.closest('section').classList.add('seen');
+  casesObserver.disconnect();
+}, {threshold: .35});
+casesObserver.observe(cases);
