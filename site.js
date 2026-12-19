@@ -13,7 +13,7 @@ function showPreview(image) {
   if (!image) film.play().catch(() => {});
 }
 
-document.querySelectorAll('#play, #watch').forEach(button => {
+document.querySelectorAll('#play, #watch, #trailer').forEach(button => {
   button.onclick = () => showPreview();
 });
 modal.onclose = () => film.pause();
@@ -21,15 +21,50 @@ modal.onclick = event => {
   if (event.target === modal) modal.close();
 };
 
-document.querySelectorAll('section').forEach(section => {
-  const image = section.querySelector('img');
-  const views = section.querySelectorAll('[data-view]');
-  views.forEach(button => {
-    button.onclick = () => {
-      views.forEach(view => view.setAttribute('aria-pressed', view === button));
-      image.src = 'assets/' + button.dataset.view + '.webp';
-      image.alt = button.textContent;
-    };
+
+const stage = document.querySelector('.stage');
+const curve = document.querySelector('#curve');
+const start = stage.querySelector('circle');
+const arrow = document.querySelector('#arrow');
+const papers = stage.querySelectorAll('article');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+
+// Measure anchors in the resting layout, independent of the entrance transforms.
+function connect() {
+  const box = stage.getBoundingClientRect();
+  const points = [...papers].map((paper, index) => {
+    const mark = paper.querySelector('mark');
+    const angle = parseFloat(getComputedStyle(paper).getPropertyValue('--tilt')) * Math.PI / 180;
+    const cx = paper.offsetWidth / 2, cy = paper.offsetHeight / 2;
+    const dx = mark.offsetLeft + mark.offsetWidth * (index ? 1 : .68) - cx;
+    const dy = mark.offsetTop + mark.offsetHeight * (index ? .5 : 1) - cy;
+    return [paper.offsetLeft + cx + dx*Math.cos(angle) - dy*Math.sin(angle),
+      paper.offsetTop + cy + dy*Math.cos(angle) + dx*Math.sin(angle)];
   });
-  section.querySelector('.zoom').onclick = () => showPreview(image);
-});
+  const [[x,y],[end,v]] = points;
+  const u = end + 11;
+  const right = Math.max(box.width * .88, u + 23);
+  const mid = papers[1].offsetTop - 12;
+  curve.setAttribute('d', 'M'+x+' '+y+' C'+x+' '+mid+' '+right+' '+(mid-20)+' '+right+' '+(mid+42)+' Q'+right+' '+v+' '+u+' '+v);
+  start.setAttribute('cx',x);
+  start.setAttribute('cy',y);
+  arrow.setAttribute('transform','translate('+u+' '+v+') rotate(-90)');
+}
+new ResizeObserver(connect).observe(stage);
+document.fonts.ready.then(connect);
+connect();
+document.querySelector('#replay').onclick = () => {
+  stage.getAnimations({subtree:true}).forEach(animation => {
+    animation.currentTime = 0;
+    animation.play();
+  });
+};
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add('seen');
+    observer.unobserve(entry.target);
+  });
+}, {threshold:.15});
+document.querySelectorAll('section').forEach(section => observer.observe(section));
