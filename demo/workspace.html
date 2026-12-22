@@ -18,10 +18,10 @@
 </style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaKmOWfnyDCtyDlupTnlKjlm77moIciPgo8cmVjdCB3aWR0aD0iOTgiIGhlaWdodD0iOTgiIHg9IjEiIHk9IjEiIGZpbGw9IiMxMDE3MjEiIHN0cm9rZT0iIzM0NDI1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHJ4PSIxNiIvPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4IDgpIHNjYWxlKDAuODQpIj4KPGcgdHJhbnNmb3JtPSJyb3RhdGUoMCA1MCA1MCkiPgo8ZyBjbGFzcz0iZm9sZC0wIj4KPHBhdGggZD0iTTkgMzNMNTEgOUg4Ni41TDQ4IDQ3LjVIMzBMOSA2OC41WiIgZmlsbD0iI0YwRjRGQyIvPgo8cGF0aCBkPSJNOSAzM0w1MSA5SDcyTDMwIDMzTDkgNjguNVoiIGZpbGw9IiM3MTlCRkYiLz4KPC9nPgo8L2c+CjxnIHRyYW5zZm9ybT0icm90YXRlKDE4MCA1MCA1MCkiPgo8ZyBjbGFzcz0iZm9sZC0xIj4KPHBhdGggZD0iTTkgMzNMNTEgOUg4Ni41TDQ4IDQ3LjVIMzBMOSA2OC41WiIgZmlsbD0iI0YwRjRGQyIvPgo8cGF0aCBkPSJNOSAzM0w1MSA5SDcyTDMwIDMzTDkgNjguNVoiIGZpbGw9IiM5MUEzQkEiLz4KPC9nPgo8L2c+CjwvZz4KPC9zdmc+Cg==">
-<title>跨语言知识工作台 · 中匈交流会演示</title>
+<title>言纬 PenWeft · 跨语言知识工作台 · 中匈交流会演示</title>
 <style>
 /* ==========================================================================
-   岐语桥 · 桌面软件设计系统 (v1.2 · 参数规范化 + 黛蓝石青东方克制科技感)
+   言纬 · 桌面软件设计系统 (v1.2 · 参数规范化 + 黛蓝石青东方克制科技感)
    - 字号 7 档：12 / 13 / 14 / 16 / 20 / 24 / 32px（中文最小 12px）
    - 圆角 4 档：6 / 10 / 14 / 999px（嵌套同心）
    - 动效 4 档：90ms 即时 / 160ms 悬停 / 280ms 布局 / 420ms 弹性滑块
@@ -5378,7 +5378,7 @@ button:hover i[data-icon=pair] path:last-child{translate:-2px 1px}
 
   <!-- Minimal Native Desktop Titlebar -->
   <header class="titlebar" aria-label="应用顶栏">
-    <div class="tb-left"><button type="button" class="tb-sign" data-act="new-chat" aria-label="岐语桥 · 返回助手"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="折域 · 图形标志">
+    <div class="tb-left"><button type="button" class="tb-sign" data-act="new-chat" aria-label="言纬 · 返回助手"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="折域 · 图形标志">
 <g transform="rotate(0 50 50)">
 <g class="fold-0">
 <path d="M9 33L51 9H86.5L48 47.5H30L9 68.5Z" fill="#151E2B" style="--night-color:#F0F4FC"/>
@@ -14817,7 +14817,7 @@ function settingsPage(route){
       ['翻译 · 匹配译文 / 下载文本','Ctrl Enter / Ctrl S'],['资料 · 在本页另存修订','Ctrl S'],['翻译、资料 · 下载核对副本','Ctrl Shift S'],['划词查找','Ctrl Shift F'],['进入划词工具栏','Alt F10'],
       ['星图选择 / 展开 / 缩放','方向键 / Enter / + −'],['收起上层面板','Esc']
     ].map(([title,keys])=>row(title,'',`<kbd>${esc(keys)}</kbd>`)).join(''))+
-    section('about','关于',row('岐语桥 · 离线演示 v3.2','中匈交流会 · 离线演示。内置词卡、活动与资料均为虚构练习。')+row('后续能力','语音合成、录音转写和图片识别仍在规划中。当前的图像与音频附件仅记录文件信息。')+row('数据索引',catalogue.book+' · SHA-256 '+(catalogue.digest||'见编译记录'))));
+    section('about','关于',row('言纬 PenWeft · 离线演示 v3.2','中匈交流会 · 离线演示。内置词卡、活动与资料均为虚构练习。')+row('后续能力','语音合成、录音转写和图片识别仍在规划中。当前的图像与音频附件仅记录文件信息。')+row('数据索引',catalogue.book+' · SHA-256 '+(catalogue.digest||'见编译记录'))));
 }
 
 
@@ -18212,7 +18212,7 @@ function renderInspector() {
     el.innerHTML =
       head('settings', '系统运行简报')
       + '<div class="inspector-body">'
-      + '<h3>岐语桥桌面端</h3>'
+      + '<h3>言纬桌面端</h3>'
       + '<div class="inspector-card">'
       + '<div class="inspector-kv"><span>推理模型</span><strong>' + esc(model.name) + '</strong></div>'
       + '<div class="inspector-kv"><span>运行模式</span><strong>仅本地</strong></div>'

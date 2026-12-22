@@ -245,3 +245,16 @@ details[open] summary:after{content:'−'}
   .description h2 br{display:none}
   details{margin-top:26px}
 }
+
+.brand span{font-size:14px;font-weight:500;letter-spacing:.01em;color:#53627b}
+#retrieval{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:7%;align-items:start;background:#eaf0fa;padding-inline:max(7%,(100% - 1220px)/2)}
+#retrieval h2{margin-bottom:0}
+#retrieval p{margin:0}
+#retrieval .links{display:flex;flex-wrap:wrap;gap:10px 28px;color:#1756b2;margin-top:20px}
+@media(max-width:900px){
+  #retrieval{grid-template-columns:1fr;gap:24px}
+  .brand span{display:none}
+}
+@media(max-width:420px){
+  #overview .pick button{font-size:13px;padding-inline:9px}
+}
