@@ -10,4 +10,4 @@
 
 [言纬离线演示](demo/workspace.html)与[言规界面导览](demo/evaluation.html)使用示例内容，不连接正式工作区或付费服务。截图和短片记录拍摄时的软件界面。仅将可公开展示的资料放入本站。
 
-当前 GitHub Pages 地址为 https://tcm-multilingual-agent.github.io/qiyu-website/ ，发布源为 main 分支根目录。提交开发分支不会替换已发布网页。
+当前 GitHub Pages 地址为 https://wanyunexus.github.io/ ，发布源为 main 分支根目录。提交开发分支不会替换已发布网页。
