@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>岐语桥 · 跨语言知识工作台与语智评测平台</title>
-<meta name="description" content="查阅多语资料、追溯译文出处，对照不同模型的回答与评分。">
+<title>万语智枢 WanyuNexus · 本地化智能语言服务系统</title>
+<meta name="description" content="万语智枢——基于模型能力感知与跨语言知识增强的本地化智能语言服务系统。用言纬整理双语文稿，用言规对照模型能力，用言砌追溯资料来源。">
 <link rel="icon" href="assets/facet.svg">
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="tours.css">
 <script defer src="site.js"></script><script defer src="tours.js"></script>
 </head>
 <body id="top">
 <header><nav>
-<a class="brand" href="#top"><img src="assets/facet.svg" alt="" width="29">岐语桥</a>
-<a href="#workspace">知识工作台</a><a href="#evaluation">语智评测</a>
+<a class="brand" href="#top"><img src="assets/facet.svg" alt="" width="29">万语智枢<span lang="en">WanyuNexus</span></a>
+<a href="#workspace">言纬</a><a href="#evaluation">言规</a><a href="#retrieval">言砌</a>
 <button id="play"><span aria-hidden="true">▷</span> 产品短片</button>
 </nav></header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ev-back" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol><symbol id="ev-compose" viewBox="0 0 24 24"><rect x="3.65" y="3.65" width="16.7" height="16.7" rx="4.5"/><path d="M8.2 12h7.6M12 8.2v7.6"/></symbol><symbol id="ev-dots" viewBox="0 0 24 24"><g fill="none" stroke-width="1.65"><circle cx="5" cy="12" r="1.08"/><circle cx="12" cy="12" r="1.08"/><circle cx="19" cy="12" r="1.08"/></g></symbol><symbol id="ev-file" viewBox="0 0 24 24"><path d="M13 3H6.4A2.2 2.2 0 0 0 4.2 5.2v13.6A2.2 2.2 0 0 0 6.4 21h11.2a2.2 2.2 0 0 0 2.2-2.2V9.8Zm0 0v6.8h6.8M8.2 14h7.6m-7.6 3.2h4.8"/></symbol><symbol id="ev-folder" viewBox="0 0 24 24"><path d="M3.2 7.4a2.2 2.2 0 0 1 2.2-2.2h3.7l2 2h7.5a2.2 2.2 0 0 1 2.2 2.2v7.8a2.2 2.2 0 0 1-2.2 2.2H5.4a2.2 2.2 0 0 1-2.2-2.2Z"/></symbol><symbol id="ev-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M14 17h6m-3-3v6"/></symbol><symbol id="ev-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.2a2.9 2.9 0 0 1 5.6 1c0 1.9-2.8 2.4-2.8 3.9m0 3.1h.01"/></symbol><symbol id="ev-history" viewBox="0 0 24 24"><path d="M3.1 10.6A9 9 0 1 1 5.2 18M2.9 6.2v4.7h4.7M12 7.2v5l3.4 2.1"/></symbol><symbol id="ev-home" viewBox="0 0 24 24"><path d="M4 10.2 12 3.8l8 6.4v8.4a1.8 1.8 0 0 1-1.8 1.8H5.8A1.8 1.8 0 0 1 4 18.6Z"/><path d="M9.6 20.4v-5.1a1.2 1.2 0 0 1 1.2-1.2h2.4a1.2 1.2 0 0 1 1.2 1.2v5.1"/></symbol><symbol id="ev-model" viewBox="0 0 24 24"><path d="m10.95 3.33-6.5 3.62A1.85 1.85 0 0 0 3.5 8.57v6.86a1.85 1.85 0 0 0 .95 1.62l6.5 3.62c.65.36 1.45.36 2.1 0l6.5-3.62a1.85 1.85 0 0 0 .95-1.62V8.57a1.85 1.85 0 0 0-.95-1.62l-6.5-3.62a2.16 2.16 0 0 0-2.1 0ZM4.2 7.2l7.8 4.45 7.8-4.45M12 11.65v9.1"/></symbol><symbol id="ev-pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol><symbol id="ev-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.75"/><path d="m15 15 4.5 4.5"/></symbol><symbol id="ev-settings" viewBox="0 0 24 24"><path stroke-width="1.85" d="m9.6 4.4.6-2.5h3.6l.6 2.5 2 .82L18.58 3.9l2.54 2.54-1.34 2.18.82 2 2.5.6v3.6l-2.5.6-.82 2 1.34 2.18-2.54 2.54L16.4 20.8l-2 .82-.6 2.5h-3.6l-.6-2.5-2-.82-2.18 1.34-2.54-2.54 1.34-2.18-.82-2-2.5-.6v-3.6l2.5-.6.82-2-1.34-2.18 2.54-2.54L7.6 5.22Z" transform="translate(1.56 .69) scale(.87)"/><circle cx="12" cy="12" r="3.4" stroke-width="1.8"/></symbol><symbol id="ev-sidebar-collapse" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M9 5.5v13m7.5-9.5-3 3 3 3"/></symbol><symbol id="ev-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2m10-10h-2M4 12H2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol><symbol id="ev-window-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="ev-window-maximize" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5"/></symbol><symbol id="ev-window-minimize" viewBox="0 0 24 24"><path d="M5.5 12.5h13"/></symbol></defs></svg>
@@ -46,19 +46,19 @@
 </section>
 <section id="overview">
   <div class="overview-title">
-    <div><small>岐语桥产品全景</small><h2>从一句话的出处，<br>到一次评测的依据。</h2></div>
-    <div class="pick"><button data-product="work">知识工作台</button><button data-product="eval">语智评测平台</button></div>
+    <div><small>万语智枢产品全景</small><h2>从一句话的出处，<br>到一次评测的依据。</h2></div>
+    <div class="pick"><button data-product="work">言纬 · 知识工作台</button><button data-product="eval">言规 · 评测平台</button></div>
   </div>
   <div class="windows" data-front="work">
     <button data-shot="work" aria-label="放大知识工作台实景"><img src="assets/answers.webp" alt="跨语言知识工作台的资料问答窗口"></button>
-    <button data-shot="eval" aria-label="放大评测平台实景"><img src="demo/assets/dark-scores.webp" alt="语智评测平台的能力对比窗口"></button>
+    <button data-shot="eval" aria-label="放大评测平台实景"><img src="demo/assets/dark-scores.webp" alt="言规模型评测平台的能力对比窗口"></button>
   </div>
 
 </section>
 <section id="workspace">
   <div class="showcase">
     <div class="description">
-      <small>跨语言知识工作台</small>
+      <small>言纬 PenWeft　/　跨语言知识工作台</small>
       <h2>读到哪一句，<br>就问哪一句。</h2>
       <p>在同一份资料里查术语、问问题。跟着引用回到原文，再把相关概念连成一张星图。</p>
       <a class="launch" href="demo/workspace.html" target="_blank" rel="noopener">进入工作台演示 ↗</a>
@@ -92,7 +92,7 @@
 <section id="evaluation">
   <div class="showcase">
     <div class="description">
-      <small>语智评测平台　/　示例数据</small>
+      <small>言规 PenNorm　/　模型能力评测平台</small>
       <h2>同一道题，<br>模型怎么答？</h2>
       <p>让多个模型回答同一组问题。核对哪些回答已经计分，再对照题目、参考答案和各模型的回答。</p>
       <a class="launch" href="demo/evaluation.html" target="_blank" rel="noopener">进入评测演示 ↗</a>
@@ -175,6 +175,16 @@
     </div>
   </div>
 </section>
+<section id="retrieval" aria-labelledby="retrieval-heading">
+  <div>
+    <small>言砌 PenMeld　/　检索与知识增强组件</small>
+    <h2 id="retrieval-heading">一条引用，回到同一版原文。</h2>
+  </div>
+  <div>
+    <p>言砌为两款软件提供本地检索。它按书目与用途筛选资料，记录片段、出处和版本。换一版资料后，仍能分清当时引用的是哪一段。</p>
+    <div class="links"><a href="#workspace">在言纬核对原文</a><a href="#evaluation">在言规对照回答</a></div>
+  </div>
+</section>
 <section id="uses">
   <small>应用场景</small><h2>同一份资料，不同的读法。</h2>
   <div class="cases">
@@ -186,12 +196,12 @@
 <section id="experience">
   <button id="trailer" aria-label="播放中匈双语短片《这一笔》"><video muted playsinline preload="none" poster="assets/cover.webp" src="assets/film.mp4"></video><span>▷　观看《这一笔》</span></button>
   <div><small>产品体验</small><h2>从你的第一份<br>资料开始。</h2>
-    <a href="demo/workspace.html" target="_blank" rel="noopener">体验知识工作台 ↗</a>
-    <a href="demo/evaluation.html" target="_blank" rel="noopener">浏览评测平台 ↗</a>
+    <a href="demo/workspace.html" target="_blank" rel="noopener">体验言纬工作台 ↗</a>
+    <a href="demo/evaluation.html" target="_blank" rel="noopener">浏览言规评测平台 ↗</a>
   </div>
 </section>
 </main>
-<footer><a class="brand" href="#top"><img src="assets/facet.svg" alt="" width="25">岐语桥</a><a href="#top">回到顶部 ↑</a></footer>
+<footer><a class="brand" href="#top"><img src="assets/facet.svg" alt="" width="25">万语智枢<span lang="en">WanyuNexus</span></a><a href="#top">回到顶部 ↑</a></footer>
 <dialog aria-label="产品预览"><form method="dialog"><button aria-label="关闭">×</button></form>
 <video controls playsinline preload="none" src="assets/film.mp4" aria-label="这一笔 · 中匈双语版"></video><img hidden alt=""></dialog>
 </body>
